@@ -1,6 +1,6 @@
-&emsp; A common passion of our group members is music. Each of us spend hours a day listening to our favorite songs and artists. However, everyone has experienced those moments where you get burnt out of your favorites, and crave something new. This project aims to satiate that hunger by providing users with an intuitive, simple way to discover new music. 
-
 ## Project Description
+
+&emsp; A common passion of our group members is music. Each of us spend hours a day listening to our favorite songs and artists. However, everyone has experienced those moments where you get burnt out of your favorites, and crave something new. This project aims to satiate that hunger by providing users with an intuitive, simple way to discover new music. 
 
 &emsp; The app provides users with options of what they would like their recommendations to be based on. They can choose between their personal listening habits, or by specifying specific songs or artists. The app then retrieves songs similar to the criteria provided. This is where the user enters the “Discovery Zone”. Here, the user listens to a snippet or preview of the full song. Then, swipes left or right on songs. A swipe left indicates a “dislike” on a song. This song is then skipped, and the next song in the queue loads and plays. A swipe right indicates a “like”. The song is added to the “matches” list. Within this list, the user can scroll through their history of likes. 
 
