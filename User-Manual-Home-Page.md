@@ -71,3 +71,8 @@ After the user has accumulated as many Matches as they wish, they can click the 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/55625910/224520234-eb0383ee-15f8-4a76-a690-a95bb60685d9.png" />
 </p>
+
+
+
+## Frequently Asked Questions
+See our [FAQ's here.](https://github.com/jefferns/CS5001/wiki/Frequently-Asked-Questions-(FAQ))
